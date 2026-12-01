@@ -113,8 +113,8 @@ export const unexplained: Unexplained[] = [
 /** The trail camera’s night: what it saw, and what it did not. */
 export const trailCam = {
   night3: 'Recorded the pirates’ dinghy at 03:10. Recorded nothing at the time of the lights.',
-  night7: 'Fired 37 times in 17 minutes, from 01:52 to 02:09. Every frame shows empty water and trees.',
-  audio: 'Video 19, at 02:03:41: a faint sound far off, like two syllables. Maybe a word. Maybe not.',
+  night7: 'Fired 37 times in 17 minutes, from 01:52 to 02:09. Some frames catch the Coast Guard searchlight. None shows the pale lights everyone saw.',
+  audio: 'Every human sound is there: the shouts, the searchlight, Kader, the adhan. The voice from the gewa grove is not. Video 19, at 02:03:41: a faint sound far off, like two syllables. Maybe a word. Maybe not.',
 }
 
 // Marks for the night-strip chart. Exact times come from the story;

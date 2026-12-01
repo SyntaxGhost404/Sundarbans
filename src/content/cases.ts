@@ -234,7 +234,7 @@ export const cases: CaseFile[] = [
     solution: [
       'No tiger took Kader. Haji saheb’s nephew Shahin, the depot manager, was running a poison-fishing and illegal shutki racket under his uncle’s good name, protected by a pirate gang he paid every month.',
       'Kader found the hidden drying platform. Shahin had him seized at dusk, staged the attack with a slashed vest and deer blood, and put a witness up to swear to it.',
-      'The witness was impossible: on the 27th of the lunar month there is no moon at dusk, and on a spring tide the Doyani’s mudbank is under water at Maghrib.',
+      'The witness was impossible: on the 28th of the lunar month there is no moon at dusk, and on a spring tide the Doyani’s mudbank is under water at Maghrib.',
       'Kader was alive, chained in a forest camp and used as leverage. The Coast Guard freed him on our coordinates. Shahin was caught near the sea mouth.',
     ],
     phenomena: [
