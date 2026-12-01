@@ -45,6 +45,9 @@
 ## Calendar (computed, Meeus)
 - Dec 2027 (BD time): First qtr Mon 6 Dec; FULL MOON Mon 13 Dec 22:09; LAST QTR Mon 20 Dec 15:10; NEW MOON Tue 28 Dec 02:13; Full moon Wed 12 Jan 2028.
 - Weekdays: Fri 10 Dec 2027; Thu 16 Dec (Victory Day); Sun 19; Mon 20; Tue 21; Wed 22; Thu 23; Fri 24; Sat 25; Sun 26; Mon 27; Mon 10 Jan 2028.
+- Oct 2027 (BD time): new moons Thu 30 Sep 08:36 and Fri 29 Oct 19:36. Crescent at Dhaka sunset on 30 Sep: 9 h old, 0.5° high (not visible); 1 Oct: 33 h old, 8° high (visible). Bangladesh 1 Jumada al-Ula 1449 = 2 Oct (Umm al-Qura: 1 Oct), so 29 Oct = 28 Jumada al-Ula: moonless dusk, conjunction after sunset on the 29th lunar day.
+- Moon at Joymoni: rises 19 Dec 23:15 (about 58% lit, low behind trees at 23:50); 25 Dec 04:19; 26 Dec 05:18.
+- Story tide clock: neap on 21–22 Dec (last quarter 20 Dec); high water about 01:30 on 22 Dec, char uncovered near 03:00; high water about 50 min later each day, so 25 Dec has a morning ebb and the small hours of 26 Dec are on the flood.
 - Sun: Mongla 19–25 Dec 2027 sunrise ~06:35–06:38, sunset ~17:21–17:24. Raja Chapitala mid-Dec 2026 sunrise ~06:30, sunset ~17:12.
 
 ## Islamic references to use (well-established)
